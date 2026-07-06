@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "psoce-unet"
+version = "0.1.0"
+description = "Sequential PSO-CE and U-Net-T-PSO pipeline for brain tumor segmentation"
+readme = "README.md"
+requires-python = ">=3.9,<3.11"
+authors = [
+  { name = "Shoffan Saifullah" }
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

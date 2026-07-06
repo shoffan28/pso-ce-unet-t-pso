@@ -1,0 +1,49 @@
+seed: 42
+output_dir: outputs/figshare_all
+
+data:
+  dataset: figshare
+  root: /path/to/Brain_Class
+  tumor_class: null
+  output_channels: 3
+
+split:
+  train_size: 0.8
+  val_size: 0.1
+  test_size: 0.1
+
+preprocessing:
+  apply_psoce: true
+
+psoce:
+  gamma_min: 2.0
+  gamma_max: 8.0
+  num_particles: 30
+  num_iterations: 100
+  seed: 42
+
+pso_hyper:
+  lr_min: 0.00001
+  lr_max: 0.01
+  dropout_min: 0.0
+  dropout_max: 0.5
+  num_particles: 5
+  num_iterations: 10
+  seed: 42
+
+model:
+  filters: [64, 128, 256, 512]
+  bottleneck_filters: 1024
+  use_batchnorm: true
+
+training:
+  image_size: 256
+  batch_size: 8
+  epochs: 50
+  learning_rate: 0.000132124081
+  dropout_rate: 0.147372513
+  early_stopping: true
+  patience: 10
+
+evaluation:
+  threshold: 0.5
